@@ -13,7 +13,7 @@
         "@blockchaincommons/uniform-resources": "^1.0.0-beta.3",
         "@noble/curves": "^2.4.0",
         "@noble/hashes": "^2.4.0",
-        "@noble/post-quantum": "^0.7.1",
+        "@noble/post-quantum": "^0.8.0",
         "@scure/base": "^2.4.0",
       },
       "devDependencies": {
@@ -57,19 +57,19 @@
 
     "@bcoe/v8-coverage": ["@bcoe/v8-coverage@1.0.2", "", {}, "sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA=="],
 
-    "@blockchaincommons/crypto": ["@blockchaincommons/crypto@1.0.0-beta.3", "", { "dependencies": { "@blockchaincommons/rand": "^1.0.0-beta.3", "@noble/ciphers": "^2.4.0", "@noble/curves": "^2.4.0", "@noble/hashes": "^2.4.0" } }, "sha512-Kd8D6naoW6PL+JnbjSChy0QXv/tST7k0Nj0J95leBdSKnmiFL4ukpEH63HW6oJnd7hY8jfqQdg7EBYs4MofowQ=="],
+    "@blockchaincommons/crypto": ["@blockchaincommons/crypto@1.0.0-beta.5", "", { "dependencies": { "@blockchaincommons/rand": "^1.0.0-beta.3", "@noble/ciphers": "^2.4.0", "@noble/curves": "^2.4.0", "@noble/hashes": "^2.4.0" } }, "sha512-TTzQfDOig0ya3CPz1Lu4/YIErB1vG5rkXG3vLojDCRgm9REoMgsfQqbELB4rkf+m8nHKXTGfgfZMu70hbd6quQ=="],
 
-    "@blockchaincommons/dcbor": ["@blockchaincommons/dcbor@1.0.0-beta.3", "", {}, "sha512-WMX+A+ohCNl5vbq8jv+8/N+ygmgFG9V2V60dggRa8WfO+Ab/vvhl7W8mMeY9Rm9iSll3CK1q0bSNoWHPWfu9eg=="],
+    "@blockchaincommons/dcbor": ["@blockchaincommons/dcbor@1.0.0-beta.5", "", {}, "sha512-dmuEkmfcJk6g/+m73F9Rosxb+sHb790fiNfOdE6CI/TFLZCnXCRr3+K1QR4Se+vtBllEBgv85s28zaC1Jnegkw=="],
 
-    "@blockchaincommons/rand": ["@blockchaincommons/rand@1.0.0-beta.3", "", {}, "sha512-SelWiTP+Ngb2y9ZOT5deyDmGFjkP0JxJxMN3GA1UOAiV05XtDgUPMPFreU3LQ9zBpAepFajE8t7IrCf2dDQRxA=="],
+    "@blockchaincommons/rand": ["@blockchaincommons/rand@1.0.0-beta.5", "", {}, "sha512-LcMoEI9sWfmBvR/kqN2jrXexrZpvhnAVlGeZTmGSUS+AkrSp9bIcJF3FMD6qV0k1yNr5oxx07lr8AJPIxLFvWg=="],
 
     "@blockchaincommons/shamir": ["@blockchaincommons/shamir@1.0.0-beta.3", "", { "dependencies": { "@blockchaincommons/crypto": "^1.0.0-beta.3", "@blockchaincommons/rand": "^1.0.0-beta.3" } }, "sha512-EI3ovNm8IKnH4ubs26vKu7SM9kblVkhNFkXbfZifSEk3AgKJTHnYk/Yl17atUyJ2vy+Z+b8rb4CckamZVYR9dQ=="],
 
-    "@blockchaincommons/sskr": ["@blockchaincommons/sskr@1.0.0-beta.3", "", { "dependencies": { "@blockchaincommons/rand": "^1.0.0-beta.3", "@blockchaincommons/shamir": "^1.0.0-beta.3" } }, "sha512-ULEhGJKxzMTl9+2Wnp9xHvZTdWQHiCAirZvVo43uBnwSLIdWEhJXHSaigEEwwGQ7xv1Df1fviL8JX2znGyowZw=="],
+    "@blockchaincommons/sskr": ["@blockchaincommons/sskr@1.0.0-beta.5", "", { "dependencies": { "@blockchaincommons/rand": "^1.0.0-beta.3", "@blockchaincommons/shamir": "^1.0.0-beta.3" } }, "sha512-kYiMpVFaebl5Yecr8lr4dA+3gk3rqVHCca+oGW08nmku/5VCishnvOL5fuo0jaCtpw3jKMX5oInd1CG7s+n11g=="],
 
-    "@blockchaincommons/tags": ["@blockchaincommons/tags@1.0.0-beta.3", "", { "dependencies": { "@blockchaincommons/dcbor": "^1.0.0-beta.3" } }, "sha512-coWqzW4d1sLFUqIQN4hJtYPzpU0HXkrL59mgjosjECzKwYpBO5Ll3ki//WerQknkRp2+38AI55WYqXcFSDcAdg=="],
+    "@blockchaincommons/tags": ["@blockchaincommons/tags@1.0.0-beta.5", "", { "dependencies": { "@blockchaincommons/dcbor": "^1.0.0-beta.3" } }, "sha512-iD19C6GmrvgxRQawkxZU/GyRUHD/UvJ8e9Sx5AyoWzSUApqRqrtO3qYbRvvgoSIRcQMiHOTLp9S3wawk9+nLBw=="],
 
-    "@blockchaincommons/uniform-resources": ["@blockchaincommons/uniform-resources@1.0.0-beta.3", "", { "dependencies": { "@blockchaincommons/crypto": "^1.0.0-beta.3", "@blockchaincommons/dcbor": "^1.0.0-beta.3" } }, "sha512-f5d8y81HC0QqYMQ9u+Wy1geBne5CI/5LqU9X4gLhRQIi3tP5FzP+DZa8CZdY6XzFdgVe2Ngg6h663pa2JCtQRw=="],
+    "@blockchaincommons/uniform-resources": ["@blockchaincommons/uniform-resources@1.0.0-beta.5", "", { "dependencies": { "@blockchaincommons/crypto": "^1.0.0-beta.3", "@blockchaincommons/dcbor": "^1.0.0-beta.3" } }, "sha512-2gSYkKr9HGbpR7Yslq5t/jddKkZJe6FhPZLY00IJEjDzi7p7agOtcGEDSjq63FTVJZoAPcnUeumSMnmVxbu4Pg=="],
 
     "@braidai/lang": ["@braidai/lang@1.1.2", "", {}, "sha512-qBcknbBufNHlui137Hft8xauQMTZDKdophmLFv05r2eNmdIv/MlPuP4TdUknHG68UdWLgVZwgxVe735HzJNIwA=="],
 
@@ -129,11 +129,11 @@
 
     "@noble/ciphers": ["@noble/ciphers@2.4.0", "", {}, "sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw=="],
 
-    "@noble/curves": ["@noble/curves@2.4.0", "", { "dependencies": { "@noble/hashes": "2.4.0" } }, "sha512-P4/62zrgfH33CneE3Dn4WhJVA22YUU0eR51wKIan4NVRvwsA0YnPTwWGpNbpuacSujmSFLvyzpyuR30+fbq2Ew=="],
+    "@noble/curves": ["@noble/curves@2.5.0", "", { "dependencies": { "@noble/hashes": "2.5.0" } }, "sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ=="],
 
-    "@noble/hashes": ["@noble/hashes@2.4.0", "", {}, "sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA=="],
+    "@noble/hashes": ["@noble/hashes@2.5.0", "", {}, "sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA=="],
 
-    "@noble/post-quantum": ["@noble/post-quantum@0.7.1", "", { "dependencies": { "@noble/ciphers": "2.4.0", "@noble/curves": "2.4.0", "@noble/hashes": "2.4.0" } }, "sha512-+P9981IiAnVh+rmcubozzVwrEy3XsN/tMhTnvsjV9VDaYpOnNCqWqKo2FLWxbu92YHfjGIlE5XnW175UK+ln+Q=="],
+    "@noble/post-quantum": ["@noble/post-quantum@0.8.0", "", { "dependencies": { "@noble/curves": "2.5.0", "@noble/hashes": "2.5.0" } }, "sha512-9ce7fJde2iItyW7zUS4GH3d3xhOshmLs9+a7Lv1nKyNELuLs0ylq9+wT6ASuERGjac0wH0MqaNlMcCAJRDYAtw=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.154.0", "", {}, "sha512-KYOUGQFlLWR+s4QMV2Q9ko38TZm7EdO87Qm7rvZLqk/webse/cDjtyxKhg/47l0byCbs/k46LT8qc4PKjAikzA=="],
 
@@ -183,7 +183,7 @@
 
     "@rushstack/ts-command-line": ["@rushstack/ts-command-line@5.3.17", "", { "dependencies": { "@rushstack/terminal": "0.24.7", "@types/argparse": "1.0.38", "argparse": "~1.0.9", "string-argv": "~0.3.1" } }, "sha512-pIwhWawZXAT0nTXwvcE/InQ7uaVAgSeIzILMb2mBrI01Hz1yEvxrhV2+DE2Fzux8aZY9OJTdLsI+sk9kZDuAJw=="],
 
-    "@scure/base": ["@scure/base@2.4.0", "", {}, "sha512-thZ1TuJwFwBblOhgsjDKvvGirBxNp+wSvY/DR6tJBJOTDhdAAcHJ8Vbr2eFnqaxeca4+t0i9KBf+uHYGWwZORg=="],
+    "@scure/base": ["@scure/base@2.5.1", "", {}, "sha512-pi38Cjk4fPUzffos11L3gf7w5WQMcY1PUG96T7FNb7OOdUxpvJaKg/SCSU/O8xaDqoJdcfDj1w3bz75wYW6fqQ=="],
 
     "@shikijs/engine-oniguruma": ["@shikijs/engine-oniguruma@3.23.0", "", { "dependencies": { "@shikijs/types": "3.23.0", "@shikijs/vscode-textmate": "^10.0.2" } }, "sha512-1nWINwKXxKKLqPibT5f4pAFLej9oZzQTsby8942OTlsJzOBZ0MWKiwzMsd+jhzu8YPCHAswGnnN1YtQfirL35g=="],
 
